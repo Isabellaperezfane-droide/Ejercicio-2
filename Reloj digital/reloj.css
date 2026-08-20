@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #9465A8;
+    font-family: 'Georgia', sans-serif;
+}
+
+.reloj {
+    background-color: #9E87AB;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.hora {
+    font-size: 50px;
+    letter-spacing: 5px;
+}

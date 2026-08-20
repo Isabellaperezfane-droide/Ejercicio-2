@@ -1,0 +1,53 @@
+body{
+    font-family: "Poppins", sans-serif;
+    background-color: #DDBAFF ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tarjeta{
+    background-color: aliceblue;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgb(0,0,0, 0.1);
+    text-align: center;
+}
+.tarjeta h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+.contador {
+    background-color: #F7E4F7;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.contador h2 {
+    font-size: 48px;
+    margin: 0;
+    color: #333;
+
+}
+.grupo-btn {
+    display: flex;
+    gap: 10px;
+
+}
+.btn{
+    flex: 1;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: beige;
+}
+.aumentar {
+    background-color: #8CFAA6 ;
+}
+.disminuir {
+    background-color: #FA8C8C;
+}
